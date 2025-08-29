@@ -1,0 +1,28 @@
+
+61. Printing statistics.
+
+=== spm ===
+
+   Number of wires:                491
+   Number of wire bits:            522
+   Number of public wires:          99
+   Number of public wire bits:     130
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                487
+     sky130_fd_sc_hd__a21o_2         1
+     sky130_fd_sc_hd__a31o_2        31
+     sky130_fd_sc_hd__and2_2        31
+     sky130_fd_sc_hd__and2b_2        1
+     sky130_fd_sc_hd__and3_2         1
+     sky130_fd_sc_hd__buf_1         15
+     sky130_fd_sc_hd__dfrtp_2       64
+     sky130_fd_sc_hd__inv_2        126
+     sky130_fd_sc_hd__nand2_2      124
+     sky130_fd_sc_hd__nand3_2       31
+     sky130_fd_sc_hd__nor2_2        31
+     sky130_fd_sc_hd__o21bai_2      31
+
+   Chip area for module '\spm': 4369.190400
+

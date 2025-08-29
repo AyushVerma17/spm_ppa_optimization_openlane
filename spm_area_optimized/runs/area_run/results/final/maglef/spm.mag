@@ -1,0 +1,225 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1756424224
+<< obsli1 >>
+rect 1104 2159 16744 17425
+<< obsm1 >>
+rect 382 2128 17558 17604
+<< metal2 >>
+rect 386 19281 442 20081
+rect 938 19281 994 20081
+rect 1490 19281 1546 20081
+rect 2042 19281 2098 20081
+rect 2594 19281 2650 20081
+rect 3146 19281 3202 20081
+rect 3698 19281 3754 20081
+rect 4250 19281 4306 20081
+rect 4802 19281 4858 20081
+rect 5354 19281 5410 20081
+rect 5906 19281 5962 20081
+rect 6458 19281 6514 20081
+rect 7010 19281 7066 20081
+rect 7562 19281 7618 20081
+rect 8114 19281 8170 20081
+rect 8666 19281 8722 20081
+rect 9218 19281 9274 20081
+rect 9770 19281 9826 20081
+rect 10322 19281 10378 20081
+rect 10874 19281 10930 20081
+rect 11426 19281 11482 20081
+rect 11978 19281 12034 20081
+rect 12530 19281 12586 20081
+rect 13082 19281 13138 20081
+rect 13634 19281 13690 20081
+rect 14186 19281 14242 20081
+rect 14738 19281 14794 20081
+rect 15290 19281 15346 20081
+rect 15842 19281 15898 20081
+rect 16394 19281 16450 20081
+rect 16946 19281 17002 20081
+rect 17498 19281 17554 20081
+rect 13358 0 13414 800
+<< obsm2 >>
+rect 498 19225 882 19394
+rect 1050 19225 1434 19394
+rect 1602 19225 1986 19394
+rect 2154 19225 2538 19394
+rect 2706 19225 3090 19394
+rect 3258 19225 3642 19394
+rect 3810 19225 4194 19394
+rect 4362 19225 4746 19394
+rect 4914 19225 5298 19394
+rect 5466 19225 5850 19394
+rect 6018 19225 6402 19394
+rect 6570 19225 6954 19394
+rect 7122 19225 7506 19394
+rect 7674 19225 8058 19394
+rect 8226 19225 8610 19394
+rect 8778 19225 9162 19394
+rect 9330 19225 9714 19394
+rect 9882 19225 10266 19394
+rect 10434 19225 10818 19394
+rect 10986 19225 11370 19394
+rect 11538 19225 11922 19394
+rect 12090 19225 12474 19394
+rect 12642 19225 13026 19394
+rect 13194 19225 13578 19394
+rect 13746 19225 14130 19394
+rect 14298 19225 14682 19394
+rect 14850 19225 15234 19394
+rect 15402 19225 15786 19394
+rect 15954 19225 16338 19394
+rect 16506 19225 16890 19394
+rect 17058 19225 17442 19394
+rect 388 856 17552 19225
+rect 388 800 13302 856
+rect 13470 800 17552 856
+<< metal3 >>
+rect 0 14968 800 15088
+rect 17137 9800 17937 9920
+rect 0 4904 800 5024
+<< obsm3 >>
+rect 800 15168 17137 17441
+rect 880 14888 17137 15168
+rect 800 10000 17137 14888
+rect 800 9720 17057 10000
+rect 800 5104 17137 9720
+rect 880 4824 17137 5104
+rect 800 2143 17137 4824
+<< metal4 >>
+rect 2899 2128 3219 17456
+rect 3559 2128 3879 17456
+rect 6809 2128 7129 17456
+rect 7469 2128 7789 17456
+rect 10719 2128 11039 17456
+rect 11379 2128 11699 17456
+rect 14629 2128 14949 17456
+rect 15289 2128 15609 17456
+<< obsm4 >>
+rect 9443 5475 10639 15605
+rect 11119 5475 11299 15605
+rect 11779 5475 14293 15605
+<< metal5 >>
+rect 1056 16004 16792 16324
+rect 1056 15344 16792 15664
+rect 1056 12196 16792 12516
+rect 1056 11536 16792 11856
+rect 1056 8388 16792 8708
+rect 1056 7728 16792 8048
+rect 1056 4580 16792 4900
+rect 1056 3920 16792 4240
+<< labels >>
+rlabel metal4 s 3559 2128 3879 17456 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal4 s 7469 2128 7789 17456 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal4 s 11379 2128 11699 17456 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal4 s 15289 2128 15609 17456 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal5 s 1056 4580 16792 4900 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal5 s 1056 8388 16792 8708 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal5 s 1056 12196 16792 12516 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal5 s 1056 16004 16792 16324 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal4 s 2899 2128 3219 17456 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal4 s 6809 2128 7129 17456 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal4 s 10719 2128 11039 17456 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal4 s 14629 2128 14949 17456 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal5 s 1056 3920 16792 4240 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal5 s 1056 7728 16792 8048 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal5 s 1056 11536 16792 11856 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal5 s 1056 15344 16792 15664 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal3 s 17137 9800 17937 9920 6 clk
+port 3 nsew signal input
+rlabel metal3 s 0 4904 800 5024 6 p
+port 4 nsew signal output
+rlabel metal2 s 13358 0 13414 800 6 rst
+port 5 nsew signal input
+rlabel metal2 s 386 19281 442 20081 6 x[0]
+port 6 nsew signal input
+rlabel metal2 s 5906 19281 5962 20081 6 x[10]
+port 7 nsew signal input
+rlabel metal2 s 6458 19281 6514 20081 6 x[11]
+port 8 nsew signal input
+rlabel metal2 s 7010 19281 7066 20081 6 x[12]
+port 9 nsew signal input
+rlabel metal2 s 7562 19281 7618 20081 6 x[13]
+port 10 nsew signal input
+rlabel metal2 s 8114 19281 8170 20081 6 x[14]
+port 11 nsew signal input
+rlabel metal2 s 8666 19281 8722 20081 6 x[15]
+port 12 nsew signal input
+rlabel metal2 s 9218 19281 9274 20081 6 x[16]
+port 13 nsew signal input
+rlabel metal2 s 9770 19281 9826 20081 6 x[17]
+port 14 nsew signal input
+rlabel metal2 s 10322 19281 10378 20081 6 x[18]
+port 15 nsew signal input
+rlabel metal2 s 10874 19281 10930 20081 6 x[19]
+port 16 nsew signal input
+rlabel metal2 s 938 19281 994 20081 6 x[1]
+port 17 nsew signal input
+rlabel metal2 s 11426 19281 11482 20081 6 x[20]
+port 18 nsew signal input
+rlabel metal2 s 11978 19281 12034 20081 6 x[21]
+port 19 nsew signal input
+rlabel metal2 s 12530 19281 12586 20081 6 x[22]
+port 20 nsew signal input
+rlabel metal2 s 13082 19281 13138 20081 6 x[23]
+port 21 nsew signal input
+rlabel metal2 s 13634 19281 13690 20081 6 x[24]
+port 22 nsew signal input
+rlabel metal2 s 14186 19281 14242 20081 6 x[25]
+port 23 nsew signal input
+rlabel metal2 s 14738 19281 14794 20081 6 x[26]
+port 24 nsew signal input
+rlabel metal2 s 15290 19281 15346 20081 6 x[27]
+port 25 nsew signal input
+rlabel metal2 s 15842 19281 15898 20081 6 x[28]
+port 26 nsew signal input
+rlabel metal2 s 16394 19281 16450 20081 6 x[29]
+port 27 nsew signal input
+rlabel metal2 s 1490 19281 1546 20081 6 x[2]
+port 28 nsew signal input
+rlabel metal2 s 16946 19281 17002 20081 6 x[30]
+port 29 nsew signal input
+rlabel metal2 s 17498 19281 17554 20081 6 x[31]
+port 30 nsew signal input
+rlabel metal2 s 2042 19281 2098 20081 6 x[3]
+port 31 nsew signal input
+rlabel metal2 s 2594 19281 2650 20081 6 x[4]
+port 32 nsew signal input
+rlabel metal2 s 3146 19281 3202 20081 6 x[5]
+port 33 nsew signal input
+rlabel metal2 s 3698 19281 3754 20081 6 x[6]
+port 34 nsew signal input
+rlabel metal2 s 4250 19281 4306 20081 6 x[7]
+port 35 nsew signal input
+rlabel metal2 s 4802 19281 4858 20081 6 x[8]
+port 36 nsew signal input
+rlabel metal2 s 5354 19281 5410 20081 6 x[9]
+port 37 nsew signal input
+rlabel metal3 s 0 14968 800 15088 6 y
+port 38 nsew signal input
+<< properties >>
+string FIXED_BBOX 0 0 17937 20081
+string LEFclass BLOCK
+string LEFview TRUE
+string GDS_END 939918
+string GDS_FILE /openlane/designs/spm_area_optimized/runs/area_run/results/signoff/spm.magic.gds
+string GDS_START 113194
+<< end >>
+

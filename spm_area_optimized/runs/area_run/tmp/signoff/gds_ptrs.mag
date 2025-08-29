@@ -1,0 +1,6 @@
+<< properties >>
+string FIXED_BBOX 0 0 17937 20081
+string GDS_END 939918
+string GDS_FILE /openlane/designs/spm_area_optimized/runs/area_run/results/signoff/spm.magic.gds
+string GDS_START 113194
+<< end >>

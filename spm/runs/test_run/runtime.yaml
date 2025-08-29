@@ -1,0 +1,139 @@
+- status: 0 - openlane design prep
+  runtime_s: 1.89
+  runtime_ts: 0h0m1s894ms
+- status: 1 - synthesis - yosys
+  runtime_s: 0.87
+  runtime_ts: 0h0m0s869ms
+- status: 2 - sta - openroad
+  runtime_s: 0.25
+  runtime_ts: 0h0m0s254ms
+- status: 3 - floorplan initialization - openroad
+  runtime_s: 0.55
+  runtime_ts: 0h0m0s553ms
+- status: 4 - io_place - openlane
+  runtime_s: 0.25
+  runtime_ts: 0h0m0s247ms
+- status: 5 - tap/decap insertion - openroad
+  runtime_s: 0.31
+  runtime_ts: 0h0m0s314ms
+- status: 6 - pdn generation - openroad
+  runtime_s: 0.32
+  runtime_ts: 0h0m0s319ms
+- status: 7 - global placement - openroad
+  runtime_s: 0.65
+  runtime_ts: 0h0m0s650ms
+- status: 8 - sta - openroad
+  runtime_s: 0.31
+  runtime_ts: 0h0m0s306ms
+- status: 9 - resizer design optimizations - openroad
+  runtime_s: 0.86
+  runtime_ts: 0h0m0s863ms
+- status: 10 - detailed placement - openroad
+  runtime_s: 0.33
+  runtime_ts: 0h0m0s328ms
+- status: 11 - sta - openroad
+  runtime_s: 0.31
+  runtime_ts: 0h0m0s308ms
+- status: 12 - cts - openroad
+  runtime_s: 17.67
+  runtime_ts: 0h0m17s669ms
+- status: 13 - sta - openroad
+  runtime_s: 0.32
+  runtime_ts: 0h0m0s318ms
+- status: 14 - resizer timing optimizations - openroad
+  runtime_s: 0.78
+  runtime_ts: 0h0m0s775ms
+- status: 15 - resizer design optimizations - openroad
+  runtime_s: 0.91
+  runtime_ts: 0h0m0s906ms
+- status: 16 - sta - openroad
+  runtime_s: 0.38
+  runtime_ts: 0h0m0s379ms
+- status: 17 - resizer timing optimizations - openroad
+  runtime_s: 0.98
+  runtime_ts: 0h0m0s979ms
+- status: 18 - sta - openroad
+  runtime_s: 0.36
+  runtime_ts: 0h0m0s359ms
+- status: 20 - write verilog - openroad
+  runtime_s: 0.3
+  runtime_ts: 0h0m0s297ms
+- status: 21 - sta - openroad
+  runtime_s: 0.37
+  runtime_ts: 0h0m0s370ms
+- status: 21 - global routing - openroad
+  runtime_s: 0.37
+  runtime_ts: 0h0m0s370ms
+- status: 22 - fill insertion - openroad
+  runtime_s: 0.39
+  runtime_ts: 0h0m0s393ms
+- status: 23 - detailed_routing - openroad
+  runtime_s: 10.1
+  runtime_ts: 0h0m10s99ms
+- status: 24 - wire lengths - openlane
+  runtime_s: 0.24
+  runtime_ts: 0h0m0s239ms
+- status: 25 - parasitics extraction - openroad
+  runtime_s: 0.38
+  runtime_ts: 0h0m0s382ms
+- status: 26 - sta - openroad
+  runtime_s: 0.87
+  runtime_ts: 0h0m0s872ms
+- status: 27 - parasitics extraction - openroad
+  runtime_s: 0.34
+  runtime_ts: 0h0m0s345ms
+- status: 28 - sta - openroad
+  runtime_s: 0.84
+  runtime_ts: 0h0m0s839ms
+- status: 29 - parasitics extraction - openroad
+  runtime_s: 0.33
+  runtime_ts: 0h0m0s334ms
+- status: 30 - sta - openroad
+  runtime_s: 0.85
+  runtime_ts: 0h0m0s850ms
+- status: 31 - sta - openroad
+  runtime_s: 0.38
+  runtime_ts: 0h0m0s376ms
+- status: 32 - ir drop report - openroad
+  runtime_s: 0.33
+  runtime_ts: 0h0m0s325ms
+- status: 33 - gdsii - magic
+  runtime_s: 0.56
+  runtime_ts: 0h0m0s557ms
+- status: 33 - lef - magic
+  runtime_s: 0.46
+  runtime_ts: 0h0m0s459ms
+- status: 34 - gdsii - klayout
+  runtime_s: 0.29
+  runtime_ts: 0h0m0s293ms
+- status: 35 - xor - klayout
+  runtime_s: 0.55
+  runtime_ts: 0h0m0s554ms
+- status: 36 - spice extraction - magic
+  runtime_s: 0.47
+  runtime_ts: 0h0m0s465ms
+- status: 38 - write verilog - openroad
+  runtime_s: 0.31
+  runtime_ts: 0h0m0s313ms
+- status: 38 - write powered verilog - openlane
+  runtime_s: 0.38
+  runtime_ts: 0h0m0s377ms
+- status: 39 - lvs - netgen
+  runtime_s: 0.11
+  runtime_ts: 0h0m0s112ms
+- status: 40 - drc - magic
+  runtime_s: 0.71
+  runtime_ts: 0h0m0s711ms
+- status: 41 - antenna check - openroad
+  runtime_s: 0.34
+  runtime_ts: 0h0m0s336ms
+- status: 42 - erc - circuit validity checker
+  runtime_s: 0.15
+  runtime_ts: 0h0m0s150ms
+---
+- status: routed
+  runtime_s: 42.0
+  runtime_ts: 0h0m42s0ms
+- status: flow completed
+  runtime_s: 52.0
+  runtime_ts: 0h0m52s0ms

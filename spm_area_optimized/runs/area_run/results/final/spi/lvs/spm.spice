@@ -1,0 +1,954 @@
+* NGSPICE file created from spm.ext - technology: sky130A
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__fill_1 abstract view
+.subckt sky130_fd_sc_hd__fill_1 VGND VNB VPB VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__xnor2_1 abstract view
+.subckt sky130_fd_sc_hd__xnor2_1 A B VGND VNB VPB VPWR Y
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__inv_2 abstract view
+.subckt sky130_fd_sc_hd__inv_2 A VGND VNB VPB VPWR Y
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__dfrtp_1 abstract view
+.subckt sky130_fd_sc_hd__dfrtp_1 CLK D RESET_B VGND VNB VPB VPWR Q
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__and2_1 abstract view
+.subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__decap_4 abstract view
+.subckt sky130_fd_sc_hd__decap_4 VGND VNB VPB VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__a31o_1 abstract view
+.subckt sky130_fd_sc_hd__a31o_1 A1 A2 A3 B1 VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_ef_sc_hd__decap_12 abstract view
+.subckt sky130_ef_sc_hd__decap_12 VPWR VGND VPB VNB
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__decap_3 abstract view
+.subckt sky130_fd_sc_hd__decap_3 VGND VNB VPB VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__dlygate4sd3_1 abstract view
+.subckt sky130_fd_sc_hd__dlygate4sd3_1 A VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__tapvpwrvgnd_1 abstract view
+.subckt sky130_fd_sc_hd__tapvpwrvgnd_1 VGND VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__nand2_1 abstract view
+.subckt sky130_fd_sc_hd__nand2_1 A B VGND VNB VPB VPWR Y
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__clkbuf_16 abstract view
+.subckt sky130_fd_sc_hd__clkbuf_16 A VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__xor2_1 abstract view
+.subckt sky130_fd_sc_hd__xor2_1 A B VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__decap_8 abstract view
+.subckt sky130_fd_sc_hd__decap_8 VGND VNB VPB VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__fill_2 abstract view
+.subckt sky130_fd_sc_hd__fill_2 VGND VNB VPB VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__decap_6 abstract view
+.subckt sky130_fd_sc_hd__decap_6 VGND VNB VPB VPWR
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__clkbuf_4 abstract view
+.subckt sky130_fd_sc_hd__clkbuf_4 A VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__clkbuf_1 abstract view
+.subckt sky130_fd_sc_hd__clkbuf_1 A VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__buf_4 abstract view
+.subckt sky130_fd_sc_hd__buf_4 A VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__nand3_1 abstract view
+.subckt sky130_fd_sc_hd__nand3_1 A B C VGND VNB VPB VPWR Y
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__a21o_1 abstract view
+.subckt sky130_fd_sc_hd__a21o_1 A1 A2 B1 VGND VNB VPB VPWR X
+.ends
+
+* Black-box entry subcircuit for sky130_fd_sc_hd__buf_1 abstract view
+.subckt sky130_fd_sc_hd__buf_1 A VGND VNB VPB VPWR X
+.ends
+
+.subckt spm VGND VPWR clk p rst x[0] x[10] x[11] x[12] x[13] x[14] x[15] x[16] x[17]
++ x[18] x[19] x[1] x[20] x[21] x[22] x[23] x[24] x[25] x[26] x[27] x[28] x[29] x[2]
++ x[30] x[31] x[3] x[4] x[5] x[6] x[7] x[8] x[9] y
+XFILLER_0_27_93 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_294_ _151_ _149_ VGND VGND VPWR VPWR genblk1\[15\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_432_ _205_ VGND VGND VPWR VPWR _086_ sky130_fd_sc_hd__inv_2
+X_501_ clknet_3_4__leaf_clk _020_ _091_ VGND VGND VPWR VPWR genblk1\[28\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_363_ genblk1\[29\].csa.sc net41 VGND VGND VPWR VPWR _194_ sky130_fd_sc_hd__and2_1
+X_415_ _203_ VGND VGND VPWR VPWR _071_ sky130_fd_sc_hd__inv_2
+XFILLER_0_18_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_346_ _183_ _181_ VGND VGND VPWR VPWR genblk1\[25\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_277_ _133_ net5 _140_ net52 VGND VGND VPWR VPWR _003_ sky130_fd_sc_hd__a31o_1
+X_329_ _165_ net16 _172_ net82 VGND VGND VPWR VPWR _014_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_0_29 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_25_139 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_16_106 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xhold63 genblk1\[20\].csa.sc VGND VGND VPWR VPWR net98 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold52 genblk1\[13\].csa.y VGND VGND VPWR VPWR net87 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold41 _131_ VGND VGND VPWR VPWR net76 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold30 genblk1\[26\].csa.sc VGND VGND VPWR VPWR net65 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_12_153 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_27_50 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XTAP_123 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_112 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_101 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_293_ _122_ net8 VGND VGND VPWR VPWR _151_ sky130_fd_sc_hd__nand2_1
+Xclkbuf_3_6__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_6__leaf_clk sky130_fd_sc_hd__clkbuf_16
+X_431_ _205_ VGND VGND VPWR VPWR _085_ sky130_fd_sc_hd__inv_2
+XFILLER_0_2_109 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_362_ genblk1\[29\].csa.sc genblk1\[29\].csa.y VGND VGND VPWR VPWR _193_ sky130_fd_sc_hd__xor2_1
+X_500_ clknet_3_5__leaf_clk genblk1\[27\].csa.hsum2 _090_ VGND VGND VPWR VPWR genblk1\[26\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_13_30 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_13_63 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_24_62 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_414_ _203_ VGND VGND VPWR VPWR _070_ sky130_fd_sc_hd__inv_2
+X_345_ _154_ net19 VGND VGND VPWR VPWR _183_ sky130_fd_sc_hd__nand2_1
+X_276_ genblk1\[12\].csa.sc net51 VGND VGND VPWR VPWR _141_ sky130_fd_sc_hd__and2_1
+XFILLER_0_4_50 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_4_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_328_ net81 genblk1\[22\].csa.y VGND VGND VPWR VPWR _173_ sky130_fd_sc_hd__and2_1
+X_259_ genblk1\[9\].csa.sc genblk1\[10\].csa.sum VGND VGND VPWR VPWR _130_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_19_126 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_21_52 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_27_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+Xhold53 genblk1\[7\].csa.sc VGND VGND VPWR VPWR net88 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold42 genblk1\[14\].csa.sc VGND VGND VPWR VPWR net77 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold20 genblk1\[23\].csa.y VGND VGND VPWR VPWR net55 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_1_51 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xhold64 genblk1\[11\].csa.sc VGND VGND VPWR VPWR net99 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold31 _185_ VGND VGND VPWR VPWR net66 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_21_154 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_16_85 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_16_63 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_16_41 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_6_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_124 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_113 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_102 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_292_ _133_ net8 _149_ net70 VGND VGND VPWR VPWR _006_ sky130_fd_sc_hd__a31o_1
+X_430_ _205_ VGND VGND VPWR VPWR _084_ sky130_fd_sc_hd__inv_2
+X_361_ _192_ net62 VGND VGND VPWR VPWR genblk1\[28\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_13_75 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_344_ _165_ net19 _181_ net74 VGND VGND VPWR VPWR _017_ sky130_fd_sc_hd__a31o_1
+X_413_ _203_ VGND VGND VPWR VPWR _069_ sky130_fd_sc_hd__inv_2
+X_275_ genblk1\[12\].csa.sc genblk1\[12\].csa.y VGND VGND VPWR VPWR _140_ sky130_fd_sc_hd__xor2_1
+X_258_ _129_ _127_ VGND VGND VPWR VPWR genblk1\[8\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_327_ genblk1\[22\].csa.sc genblk1\[22\].csa.y VGND VGND VPWR VPWR _172_ sky130_fd_sc_hd__xor2_1
+Xhold54 _125_ VGND VGND VPWR VPWR net89 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_21_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_21_111 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold43 _147_ VGND VGND VPWR VPWR net78 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold21 _176_ VGND VGND VPWR VPWR net56 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold65 genblk1\[17\].csa.sc VGND VGND VPWR VPWR net100 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold10 genblk1\[30\].csa.y VGND VGND VPWR VPWR net45 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold32 genblk1\[3\].csa.sc VGND VGND VPWR VPWR net67 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_16_75 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_16_20 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_9_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XTAP_125 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_27_85 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_114 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_103 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_5_108 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_291_ genblk1\[15\].csa.sc net69 VGND VGND VPWR VPWR _150_ sky130_fd_sc_hd__and2_1
+XFILLER_0_4_141 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_360_ _097_ net22 VGND VGND VPWR VPWR _192_ sky130_fd_sc_hd__nand2_1
+X_489_ clknet_3_7__leaf_clk _014_ _079_ VGND VGND VPWR VPWR genblk1\[22\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_111 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_412_ _203_ VGND VGND VPWR VPWR _068_ sky130_fd_sc_hd__inv_2
+X_343_ net73 genblk1\[25\].csa.y VGND VGND VPWR VPWR _182_ sky130_fd_sc_hd__and2_1
+X_274_ _139_ _137_ VGND VGND VPWR VPWR genblk1\[11\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_326_ _171_ _169_ VGND VGND VPWR VPWR genblk1\[21\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_257_ _122_ net32 VGND VGND VPWR VPWR _129_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_19_64 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_309_ _154_ net11 VGND VGND VPWR VPWR _161_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_15_142 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold44 genblk1\[20\].csa.y VGND VGND VPWR VPWR net79 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold11 _197_ VGND VGND VPWR VPWR net46 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold55 genblk1\[28\].csa.sc VGND VGND VPWR VPWR net90 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold22 genblk1\[11\].csa.y VGND VGND VPWR VPWR net57 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold33 _112_ VGND VGND VPWR VPWR net68 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_12_112 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XTAP_126 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_115 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_104 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_4_131 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_7_63 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_488_ clknet_3_7__leaf_clk genblk1\[21\].csa.hsum2 _078_ VGND VGND VPWR VPWR genblk1\[20\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_290_ genblk1\[15\].csa.sc net69 VGND VGND VPWR VPWR _149_ sky130_fd_sc_hd__xor2_1
+X_411_ _203_ VGND VGND VPWR VPWR _067_ sky130_fd_sc_hd__inv_2
+X_342_ genblk1\[25\].csa.sc genblk1\[25\].csa.y VGND VGND VPWR VPWR _181_ sky130_fd_sc_hd__xor2_1
+X_273_ _122_ net4 VGND VGND VPWR VPWR _139_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_24_76 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_4_64 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_325_ _154_ net15 VGND VGND VPWR VPWR _171_ sky130_fd_sc_hd__nand2_1
+X_256_ _099_ net32 _127_ net38 VGND VGND VPWR VPWR _029_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_19_118 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_308_ _133_ net11 _159_ net48 VGND VGND VPWR VPWR _009_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_21_88 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_239_ net94 genblk1\[5\].csa.y VGND VGND VPWR VPWR _118_ sky130_fd_sc_hd__and2_1
+Xhold45 _167_ VGND VGND VPWR VPWR net80 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold34 genblk1\[15\].csa.y VGND VGND VPWR VPWR net69 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold12 genblk1\[18\].csa.y VGND VGND VPWR VPWR net47 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold56 genblk1\[2\].csa.sc VGND VGND VPWR VPWR net91 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold23 _138_ VGND VGND VPWR VPWR net58 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_21_102 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xoutput35 net35 VGND VGND VPWR VPWR p sky130_fd_sc_hd__clkbuf_4
+XTAP_127 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_116 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_105 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+Xclkbuf_3_1__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_1__leaf_clk sky130_fd_sc_hd__clkbuf_16
+XFILLER_0_27_32 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_4_165 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_487_ clknet_3_7__leaf_clk _013_ _077_ VGND VGND VPWR VPWR genblk1\[21\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_135 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_1_113 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_13_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_410_ _203_ VGND VGND VPWR VPWR _066_ sky130_fd_sc_hd__inv_2
+X_341_ _180_ _178_ VGND VGND VPWR VPWR genblk1\[24\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_272_ _133_ net4 _137_ net58 VGND VGND VPWR VPWR _002_ sky130_fd_sc_hd__a31o_1
+X_324_ _165_ net15 _169_ net84 VGND VGND VPWR VPWR _013_ sky130_fd_sc_hd__a31o_1
+X_255_ genblk1\[8\].csa.sc net37 VGND VGND VPWR VPWR _128_ sky130_fd_sc_hd__and2_1
+XFILLER_0_19_11 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_24_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_307_ genblk1\[18\].csa.sc net47 VGND VGND VPWR VPWR _160_ sky130_fd_sc_hd__and2_1
+X_238_ genblk1\[5\].csa.sc genblk1\[5\].csa.y VGND VGND VPWR VPWR _117_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_1_55 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold24 genblk1\[16\].csa.sc VGND VGND VPWR VPWR net59 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold35 _150_ VGND VGND VPWR VPWR net70 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold13 _160_ VGND VGND VPWR VPWR net48 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold46 genblk1\[22\].csa.sc VGND VGND VPWR VPWR net81 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_15_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold57 _109_ VGND VGND VPWR VPWR net92 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_16_56 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_16_45 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_16_12 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_18_3 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_7_163 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XTAP_128 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_27_22 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_117 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_106 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XPHY_0 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_7_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_486_ clknet_3_7__leaf_clk genblk1\[20\].csa.hsum2 _076_ VGND VGND VPWR VPWR genblk1\[19\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_147 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_1_125 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_13_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_340_ _154_ net18 VGND VGND VPWR VPWR _180_ sky130_fd_sc_hd__nand2_1
+X_271_ genblk1\[11\].csa.sc net57 VGND VGND VPWR VPWR _138_ sky130_fd_sc_hd__and2_1
+XFILLER_0_4_88 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_4_99 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_469_ clknet_3_1__leaf_clk _003_ _059_ VGND VGND VPWR VPWR genblk1\[12\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_323_ net83 genblk1\[21\].csa.y VGND VGND VPWR VPWR _170_ sky130_fd_sc_hd__and2_1
+X_254_ genblk1\[8\].csa.sc net37 VGND VGND VPWR VPWR _127_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_19_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_10_58 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_21_46 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_306_ genblk1\[18\].csa.sc net47 VGND VGND VPWR VPWR _159_ sky130_fd_sc_hd__xor2_1
+X_237_ _116_ _114_ VGND VGND VPWR VPWR genblk1\[4\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+Xhold25 _153_ VGND VGND VPWR VPWR net60 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_27_8 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold47 _173_ VGND VGND VPWR VPWR net82 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold14 genblk1\[1\].csa.y VGND VGND VPWR VPWR net49 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold36 genblk1\[27\].csa.sc VGND VGND VPWR VPWR net71 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold58 genblk1\[10\].csa.sc VGND VGND VPWR VPWR net93 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_21_126 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_12_126 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_12_137 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_7_142 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_129 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_118 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_107 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XPHY_1 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_485_ clknet_3_6__leaf_clk _012_ _075_ VGND VGND VPWR VPWR genblk1\[20\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_159 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_270_ net99 net57 VGND VGND VPWR VPWR _137_ sky130_fd_sc_hd__xor2_1
+X_468_ clknet_3_0__leaf_clk genblk1\[11\].csa.hsum2 _058_ VGND VGND VPWR VPWR genblk1\[10\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_399_ _202_ VGND VGND VPWR VPWR _056_ sky130_fd_sc_hd__inv_2
+X_322_ genblk1\[21\].csa.sc genblk1\[21\].csa.y VGND VGND VPWR VPWR _169_ sky130_fd_sc_hd__xor2_1
+X_253_ _126_ _124_ VGND VGND VPWR VPWR genblk1\[7\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+Xclkbuf_3_7__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_7__leaf_clk sky130_fd_sc_hd__clkbuf_16
+X_305_ _158_ _156_ VGND VGND VPWR VPWR genblk1\[17\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_236_ _098_ net28 VGND VGND VPWR VPWR _116_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_15_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_1_57 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xhold48 genblk1\[21\].csa.sc VGND VGND VPWR VPWR net83 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold59 genblk1\[5\].csa.sc VGND VGND VPWR VPWR net94 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold26 genblk1\[28\].csa.y VGND VGND VPWR VPWR net61 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold15 _106_ VGND VGND VPWR VPWR net50 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold37 _188_ VGND VGND VPWR VPWR net72 sky130_fd_sc_hd__dlygate4sd3_1
+X_219_ genblk1\[1\].csa.sc net49 VGND VGND VPWR VPWR _106_ sky130_fd_sc_hd__and2_1
+XFILLER_0_7_110 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_27_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_119 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_108 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+Xclkbuf_0_clk clk VGND VGND VPWR VPWR clknet_0_clk sky130_fd_sc_hd__clkbuf_16
+XPHY_2 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_484_ clknet_3_7__leaf_clk genblk1\[19\].csa.hsum2 _074_ VGND VGND VPWR VPWR genblk1\[18\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_105 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_467_ clknet_3_1__leaf_clk _002_ _057_ VGND VGND VPWR VPWR genblk1\[11\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_398_ _202_ VGND VGND VPWR VPWR _055_ sky130_fd_sc_hd__inv_2
+X_252_ _122_ net31 VGND VGND VPWR VPWR _126_ sky130_fd_sc_hd__nand2_1
+X_321_ _168_ _166_ VGND VGND VPWR VPWR genblk1\[20\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_27_111 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_304_ _154_ net10 VGND VGND VPWR VPWR _158_ sky130_fd_sc_hd__nand2_1
+X_235_ _099_ net28 _114_ _115_ VGND VGND VPWR VPWR _025_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_1_69 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xhold49 _170_ VGND VGND VPWR VPWR net84 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold38 genblk1\[25\].csa.sc VGND VGND VPWR VPWR net73 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold27 _190_ VGND VGND VPWR VPWR net62 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold16 genblk1\[12\].csa.y VGND VGND VPWR VPWR net51 sky130_fd_sc_hd__dlygate4sd3_1
+X_218_ genblk1\[1\].csa.sc genblk1\[1\].csa.y VGND VGND VPWR VPWR _105_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_7_100 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XTAP_109 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_16_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XPHY_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_483_ clknet_3_6__leaf_clk _010_ _073_ VGND VGND VPWR VPWR genblk1\[19\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_24_37 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_397_ _202_ VGND VGND VPWR VPWR _054_ sky130_fd_sc_hd__inv_2
+X_466_ clknet_3_2__leaf_clk genblk1\[10\].csa.hsum2 _056_ VGND VGND VPWR VPWR genblk1\[10\].csa.sum
++ sky130_fd_sc_hd__dfrtp_1
+X_320_ _154_ net14 VGND VGND VPWR VPWR _168_ sky130_fd_sc_hd__nand2_1
+X_251_ _099_ net31 _124_ net89 VGND VGND VPWR VPWR _028_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_27_156 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_449_ clknet_3_0__leaf_clk _022_ _039_ VGND VGND VPWR VPWR genblk1\[2\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_18_112 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_234_ net97 genblk1\[4\].csa.y VGND VGND VPWR VPWR _115_ sky130_fd_sc_hd__and2_1
+X_303_ _133_ net10 _156_ _157_ VGND VGND VPWR VPWR _008_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_1_15 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xhold28 genblk1\[19\].csa.y VGND VGND VPWR VPWR net63 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold39 _182_ VGND VGND VPWR VPWR net74 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold17 _141_ VGND VGND VPWR VPWR net52 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_16_49 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_217_ _104_ VGND VGND VPWR VPWR _031_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_12_118 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_22_70 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_27_26 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XPHY_4 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_482_ clknet_3_6__leaf_clk genblk1\[18\].csa.hsum2 _072_ VGND VGND VPWR VPWR genblk1\[17\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_396_ _202_ VGND VGND VPWR VPWR _053_ sky130_fd_sc_hd__inv_2
+X_465_ clknet_3_0__leaf_clk _001_ _055_ VGND VGND VPWR VPWR genblk1\[10\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_250_ net88 genblk1\[7\].csa.y VGND VGND VPWR VPWR _125_ sky130_fd_sc_hd__and2_1
+XFILLER_0_10_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_379_ _200_ VGND VGND VPWR VPWR _038_ sky130_fd_sc_hd__inv_2
+X_448_ clknet_3_1__leaf_clk genblk1\[1\].csa.hsum2 _038_ VGND VGND VPWR VPWR csa0.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_18_146 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_24_138 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_24_105 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_302_ net100 genblk1\[17\].csa.y VGND VGND VPWR VPWR _157_ sky130_fd_sc_hd__and2_1
+XFILLER_0_1_27 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_233_ genblk1\[4\].csa.sc genblk1\[4\].csa.y VGND VGND VPWR VPWR _114_ sky130_fd_sc_hd__xor2_1
+Xhold29 _163_ VGND VGND VPWR VPWR net64 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_11_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold18 genblk1\[10\].csa.y VGND VGND VPWR VPWR net53 sky130_fd_sc_hd__dlygate4sd3_1
+X_216_ _032_ _103_ VGND VGND VPWR VPWR _104_ sky130_fd_sc_hd__and2_1
+XFILLER_0_27_38 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_5 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_23_6 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_481_ clknet_3_6__leaf_clk _009_ _071_ VGND VGND VPWR VPWR genblk1\[18\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_0_141 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_464_ clknet_3_3__leaf_clk genblk1\[9\].csa.hsum2 _054_ VGND VGND VPWR VPWR genblk1\[8\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+Xclkbuf_3_2__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_2__leaf_clk sky130_fd_sc_hd__clkbuf_16
+X_395_ _199_ VGND VGND VPWR VPWR _202_ sky130_fd_sc_hd__buf_4
+X_447_ clknet_3_0__leaf_clk _011_ _037_ VGND VGND VPWR VPWR genblk1\[1\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_378_ _200_ VGND VGND VPWR VPWR _037_ sky130_fd_sc_hd__inv_2
+XFILLER_0_24_117 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_301_ genblk1\[17\].csa.sc genblk1\[17\].csa.y VGND VGND VPWR VPWR _156_ sky130_fd_sc_hd__xor2_1
+X_232_ _113_ _111_ VGND VGND VPWR VPWR genblk1\[3\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_1_39 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xhold19 _134_ VGND VGND VPWR VPWR net54 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_16_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_215_ _097_ net26 tcmp.z VGND VGND VPWR VPWR _103_ sky130_fd_sc_hd__nand3_1
+XFILLER_0_22_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_6 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_7_27 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_480_ clknet_3_6__leaf_clk genblk1\[17\].csa.hsum2 _070_ VGND VGND VPWR VPWR genblk1\[16\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_0_153 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_14_3 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_394_ _201_ VGND VGND VPWR VPWR _052_ sky130_fd_sc_hd__inv_2
+X_463_ clknet_3_2__leaf_clk _030_ _053_ VGND VGND VPWR VPWR genblk1\[9\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_40 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_14_51 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_3_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_377_ _200_ VGND VGND VPWR VPWR _036_ sky130_fd_sc_hd__inv_2
+X_446_ clknet_3_1__leaf_clk _031_ _036_ VGND VGND VPWR VPWR genblk1\[30\].csa.y sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_18_104 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_300_ _155_ _152_ VGND VGND VPWR VPWR genblk1\[16\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_231_ _098_ net27 VGND VGND VPWR VPWR _113_ sky130_fd_sc_hd__nand2_1
+X_429_ _205_ VGND VGND VPWR VPWR _083_ sky130_fd_sc_hd__inv_2
+Xinput1 rst VGND VGND VPWR VPWR net1 sky130_fd_sc_hd__clkbuf_1
+XTAP_90 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_214_ _097_ net26 net36 VGND VGND VPWR VPWR _032_ sky130_fd_sc_hd__a21o_1
+XFILLER_0_2_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_7 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_165 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_462_ clknet_3_2__leaf_clk genblk1\[8\].csa.hsum2 _052_ VGND VGND VPWR VPWR genblk1\[7\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_393_ _201_ VGND VGND VPWR VPWR _051_ sky130_fd_sc_hd__inv_2
+XFILLER_0_4_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_14_63 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_25_73 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_445_ clknet_3_1__leaf_clk _032_ _035_ VGND VGND VPWR VPWR tcmp.z sky130_fd_sc_hd__dfrtp_1
+X_376_ _200_ VGND VGND VPWR VPWR _035_ sky130_fd_sc_hd__inv_2
+X_230_ _099_ net27 _111_ net68 VGND VGND VPWR VPWR _024_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_23_163 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_15_108 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_359_ _165_ net22 _190_ _191_ VGND VGND VPWR VPWR _020_ sky130_fd_sc_hd__a31o_1
+X_428_ _199_ VGND VGND VPWR VPWR _205_ sky130_fd_sc_hd__buf_4
+Xinput2 x[0] VGND VGND VPWR VPWR net2 sky130_fd_sc_hd__buf_1
+XTAP_80 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_91 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_20_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_213_ _102_ _100_ VGND VGND VPWR VPWR csa0.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_11_111 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_8 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_3_130 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_0_133 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_392_ _201_ VGND VGND VPWR VPWR _050_ sky130_fd_sc_hd__inv_2
+X_461_ clknet_3_2__leaf_clk _029_ _051_ VGND VGND VPWR VPWR genblk1\[8\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_75 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_444_ clknet_3_0__leaf_clk csa0.hsum2 _034_ VGND VGND VPWR VPWR net35 sky130_fd_sc_hd__dfrtp_1
+X_375_ _200_ VGND VGND VPWR VPWR _034_ sky130_fd_sc_hd__inv_2
+XFILLER_0_18_139 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_427_ _204_ VGND VGND VPWR VPWR _082_ sky130_fd_sc_hd__inv_2
+X_358_ net90 net61 VGND VGND VPWR VPWR _191_ sky130_fd_sc_hd__and2_1
+Xinput3 x[10] VGND VGND VPWR VPWR net3 sky130_fd_sc_hd__buf_1
+X_289_ _148_ _146_ VGND VGND VPWR VPWR genblk1\[14\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XTAP_92 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_70 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_81 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_212_ _098_ net2 VGND VGND VPWR VPWR _102_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_7_106 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_2_85 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_2_41 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_9 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_3_153 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_391_ _201_ VGND VGND VPWR VPWR _049_ sky130_fd_sc_hd__inv_2
+X_460_ clknet_3_2__leaf_clk genblk1\[7\].csa.hsum2 _050_ VGND VGND VPWR VPWR genblk1\[6\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_12_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_374_ _200_ VGND VGND VPWR VPWR _033_ sky130_fd_sc_hd__inv_2
+X_443_ clknet_3_0__leaf_clk _000_ _033_ VGND VGND VPWR VPWR csa0.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_3 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xinput4 x[11] VGND VGND VPWR VPWR net4 sky130_fd_sc_hd__buf_1
+X_288_ _122_ net7 VGND VGND VPWR VPWR _148_ sky130_fd_sc_hd__nand2_1
+X_426_ _204_ VGND VGND VPWR VPWR _081_ sky130_fd_sc_hd__inv_2
+X_357_ genblk1\[28\].csa.sc net61 VGND VGND VPWR VPWR _190_ sky130_fd_sc_hd__xor2_1
+XTAP_60 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_71 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_82 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_11_66 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XTAP_93 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_14_154 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_211_ _099_ net2 _100_ net44 VGND VGND VPWR VPWR _000_ sky130_fd_sc_hd__a31o_1
+X_409_ _203_ VGND VGND VPWR VPWR _065_ sky130_fd_sc_hd__inv_2
+XFILLER_0_2_97 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_2_53 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_113 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_390_ _201_ VGND VGND VPWR VPWR _048_ sky130_fd_sc_hd__inv_2
+XFILLER_0_3_7 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_373_ _199_ VGND VGND VPWR VPWR _200_ sky130_fd_sc_hd__buf_4
+X_442_ _199_ VGND VGND VPWR VPWR _096_ sky130_fd_sc_hd__inv_2
+XFILLER_0_25_65 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xinput5 x[12] VGND VGND VPWR VPWR net5 sky130_fd_sc_hd__buf_1
+X_425_ _204_ VGND VGND VPWR VPWR _080_ sky130_fd_sc_hd__inv_2
+X_287_ _133_ net7 _146_ net78 VGND VGND VPWR VPWR _005_ sky130_fd_sc_hd__a31o_1
+X_356_ _189_ _187_ VGND VGND VPWR VPWR genblk1\[27\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_14_133 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_14_111 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XTAP_94 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_61 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_72 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_83 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_20_136 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_408_ _203_ VGND VGND VPWR VPWR _064_ sky130_fd_sc_hd__inv_2
+X_210_ csa0.sc net43 VGND VGND VPWR VPWR _101_ sky130_fd_sc_hd__and2_1
+XFILLER_0_2_65 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_339_ _165_ net18 _178_ net40 VGND VGND VPWR VPWR _016_ sky130_fd_sc_hd__a31o_1
+Xinput30 x[6] VGND VGND VPWR VPWR net30 sky130_fd_sc_hd__buf_1
+XFILLER_0_17_55 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_0_125 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_8_75 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_372_ net1 VGND VGND VPWR VPWR _199_ sky130_fd_sc_hd__buf_4
+X_441_ _199_ VGND VGND VPWR VPWR _095_ sky130_fd_sc_hd__inv_2
+XFILLER_0_25_55 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_5_10 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_424_ _204_ VGND VGND VPWR VPWR _079_ sky130_fd_sc_hd__inv_2
+X_286_ net77 genblk1\[14\].csa.y VGND VGND VPWR VPWR _147_ sky130_fd_sc_hd__and2_1
+X_355_ _097_ net21 VGND VGND VPWR VPWR _189_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_11_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+Xinput6 x[13] VGND VGND VPWR VPWR net6 sky130_fd_sc_hd__buf_1
+XTAP_95 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_62 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_73 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_84 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+Xclkbuf_3_3__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_3__leaf_clk sky130_fd_sc_hd__clkbuf_16
+X_407_ _203_ VGND VGND VPWR VPWR _063_ sky130_fd_sc_hd__inv_2
+XFILLER_0_22_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_2_77 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_338_ genblk1\[24\].csa.sc net39 VGND VGND VPWR VPWR _179_ sky130_fd_sc_hd__and2_1
+X_269_ _136_ net54 VGND VGND VPWR VPWR genblk1\[10\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+Xinput20 x[26] VGND VGND VPWR VPWR net20 sky130_fd_sc_hd__buf_1
+Xinput31 x[7] VGND VGND VPWR VPWR net31 sky130_fd_sc_hd__buf_1
+XFILLER_0_17_34 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_137 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_440_ _199_ VGND VGND VPWR VPWR _094_ sky130_fd_sc_hd__inv_2
+X_371_ _198_ _196_ VGND VGND VPWR VPWR genblk1\[30\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_25_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_423_ _204_ VGND VGND VPWR VPWR _078_ sky130_fd_sc_hd__inv_2
+XFILLER_0_23_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_285_ genblk1\[14\].csa.sc genblk1\[14\].csa.y VGND VGND VPWR VPWR _146_ sky130_fd_sc_hd__xor2_1
+X_354_ _165_ net21 _187_ net72 VGND VGND VPWR VPWR _019_ sky130_fd_sc_hd__a31o_1
+Xinput7 x[14] VGND VGND VPWR VPWR net7 sky130_fd_sc_hd__buf_1
+XTAP_96 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_63 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_74 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_85 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_9_162 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_22_79 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_406_ _199_ VGND VGND VPWR VPWR _203_ sky130_fd_sc_hd__buf_4
+X_268_ _122_ net3 VGND VGND VPWR VPWR _136_ sky130_fd_sc_hd__nand2_1
+X_337_ genblk1\[24\].csa.sc net39 VGND VGND VPWR VPWR _178_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_6_165 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_17_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xinput21 x[27] VGND VGND VPWR VPWR net21 sky130_fd_sc_hd__buf_1
+Xinput10 x[17] VGND VGND VPWR VPWR net10 sky130_fd_sc_hd__buf_1
+Xinput32 x[8] VGND VGND VPWR VPWR net32 sky130_fd_sc_hd__buf_1
+XFILLER_0_3_124 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_3_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_8_11 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_14_36 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_370_ _097_ net25 VGND VGND VPWR VPWR _198_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_26_111 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_499_ clknet_3_5__leaf_clk _019_ _089_ VGND VGND VPWR VPWR genblk1\[27\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_422_ _204_ VGND VGND VPWR VPWR _077_ sky130_fd_sc_hd__inv_2
+XFILLER_0_17_133 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_353_ net71 genblk1\[27\].csa.y VGND VGND VPWR VPWR _188_ sky130_fd_sc_hd__and2_1
+X_284_ _145_ _143_ VGND VGND VPWR VPWR genblk1\[13\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+Xinput8 x[15] VGND VGND VPWR VPWR net8 sky130_fd_sc_hd__clkbuf_1
+XTAP_97 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_64 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_75 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_11_48 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_86 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_336_ _177_ _175_ VGND VGND VPWR VPWR genblk1\[23\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_405_ _202_ VGND VGND VPWR VPWR _062_ sky130_fd_sc_hd__inv_2
+X_267_ _133_ net3 _134_ _135_ VGND VGND VPWR VPWR _001_ sky130_fd_sc_hd__a31o_1
+Xinput22 x[28] VGND VGND VPWR VPWR net22 sky130_fd_sc_hd__buf_1
+Xinput11 x[18] VGND VGND VPWR VPWR net11 sky130_fd_sc_hd__buf_1
+X_319_ _165_ net14 _166_ net80 VGND VGND VPWR VPWR _012_ sky130_fd_sc_hd__a31o_1
+Xinput33 x[9] VGND VGND VPWR VPWR net33 sky130_fd_sc_hd__buf_1
+XFILLER_0_8_67 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_498_ clknet_3_5__leaf_clk genblk1\[26\].csa.hsum2 _088_ VGND VGND VPWR VPWR genblk1\[25\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_421_ _204_ VGND VGND VPWR VPWR _076_ sky130_fd_sc_hd__inv_2
+Xinput9 x[16] VGND VGND VPWR VPWR net9 sky130_fd_sc_hd__clkbuf_1
+XTAP_98 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_65 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_352_ genblk1\[27\].csa.sc genblk1\[27\].csa.y VGND VGND VPWR VPWR _187_ sky130_fd_sc_hd__xor2_1
+XTAP_76 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_87 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_283_ _122_ net6 VGND VGND VPWR VPWR _145_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_14_148 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_14_126 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_14_115 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_335_ _154_ net17 VGND VGND VPWR VPWR _177_ sky130_fd_sc_hd__nand2_1
+X_266_ net93 net53 VGND VGND VPWR VPWR _135_ sky130_fd_sc_hd__and2_1
+X_404_ _202_ VGND VGND VPWR VPWR _061_ sky130_fd_sc_hd__inv_2
+XFILLER_0_6_156 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xinput12 x[19] VGND VGND VPWR VPWR net12 sky130_fd_sc_hd__buf_1
+X_318_ genblk1\[20\].csa.sc net79 VGND VGND VPWR VPWR _167_ sky130_fd_sc_hd__and2_1
+X_249_ genblk1\[7\].csa.sc genblk1\[7\].csa.y VGND VGND VPWR VPWR _124_ sky130_fd_sc_hd__xor2_1
+Xinput23 x[29] VGND VGND VPWR VPWR net23 sky130_fd_sc_hd__buf_1
+Xinput34 y VGND VGND VPWR VPWR net34 sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_3_104 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_3_159 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_23_80 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_8_24 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xhold1 tcmp.z VGND VGND VPWR VPWR net36 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_12_9 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_497_ clknet_3_5__leaf_clk _018_ _087_ VGND VGND VPWR VPWR genblk1\[26\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_420_ _204_ VGND VGND VPWR VPWR _075_ sky130_fd_sc_hd__inv_2
+X_351_ _186_ _184_ VGND VGND VPWR VPWR genblk1\[26\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_282_ _133_ net6 _143_ net86 VGND VGND VPWR VPWR _004_ sky130_fd_sc_hd__a31o_1
+XTAP_99 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_66 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_77 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_88 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XPHY_50 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_22_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_334_ _165_ net17 _175_ net56 VGND VGND VPWR VPWR _015_ sky130_fd_sc_hd__a31o_1
+X_403_ _202_ VGND VGND VPWR VPWR _060_ sky130_fd_sc_hd__inv_2
+XFILLER_0_2_15 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_265_ genblk1\[10\].csa.sc net53 VGND VGND VPWR VPWR _134_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_10_141 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_12_82 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+Xinput24 x[2] VGND VGND VPWR VPWR net24 sky130_fd_sc_hd__buf_1
+X_317_ net98 genblk1\[20\].csa.y VGND VGND VPWR VPWR _166_ sky130_fd_sc_hd__xor2_1
+Xinput13 x[1] VGND VGND VPWR VPWR net13 sky130_fd_sc_hd__buf_1
+X_248_ _123_ _120_ VGND VGND VPWR VPWR genblk1\[6\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_19_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_18_92 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_18_81 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+Xhold2 genblk1\[8\].csa.y VGND VGND VPWR VPWR net37 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_0_81 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_496_ clknet_3_4__leaf_clk genblk1\[25\].csa.hsum2 _086_ VGND VGND VPWR VPWR genblk1\[24\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_8_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_23_117 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_350_ _097_ net20 VGND VGND VPWR VPWR _186_ sky130_fd_sc_hd__nand2_1
+X_281_ net85 genblk1\[13\].csa.y VGND VGND VPWR VPWR _144_ sky130_fd_sc_hd__and2_1
+X_479_ clknet_3_6__leaf_clk _008_ _069_ VGND VGND VPWR VPWR genblk1\[17\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_139 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_67 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_56 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_78 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_89 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_9_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_51 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_40 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_333_ genblk1\[23\].csa.sc net55 VGND VGND VPWR VPWR _176_ sky130_fd_sc_hd__and2_1
+X_264_ _098_ VGND VGND VPWR VPWR _133_ sky130_fd_sc_hd__clkbuf_4
+XFILLER_0_2_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_402_ _202_ VGND VGND VPWR VPWR _059_ sky130_fd_sc_hd__inv_2
+Xinput25 x[30] VGND VGND VPWR VPWR net25 sky130_fd_sc_hd__buf_1
+Xinput14 x[20] VGND VGND VPWR VPWR net14 sky130_fd_sc_hd__clkbuf_1
+X_247_ _122_ net30 VGND VGND VPWR VPWR _123_ sky130_fd_sc_hd__nand2_1
+X_316_ _098_ VGND VGND VPWR VPWR _165_ sky130_fd_sc_hd__clkbuf_4
+XFILLER_0_3_81 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_109 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+Xhold3 _128_ VGND VGND VPWR VPWR net38 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_20_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_495_ clknet_3_5__leaf_clk _017_ _085_ VGND VGND VPWR VPWR genblk1\[25\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_9_91 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_23_129 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_280_ net85 net87 VGND VGND VPWR VPWR _143_ sky130_fd_sc_hd__xor2_1
+X_478_ clknet_3_6__leaf_clk genblk1\[16\].csa.hsum2 _068_ VGND VGND VPWR VPWR genblk1\[15\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XTAP_57 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_68 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_79 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_9_156 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XPHY_52 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_22_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_41 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_263_ _132_ _130_ VGND VGND VPWR VPWR genblk1\[9\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_332_ genblk1\[23\].csa.sc net55 VGND VGND VPWR VPWR _175_ sky130_fd_sc_hd__xor2_1
+XPHY_30 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_401_ _202_ VGND VGND VPWR VPWR _058_ sky130_fd_sc_hd__inv_2
+Xinput26 x[31] VGND VGND VPWR VPWR net26 sky130_fd_sc_hd__buf_1
+Xinput15 x[21] VGND VGND VPWR VPWR net15 sky130_fd_sc_hd__buf_1
+X_315_ _164_ _162_ VGND VGND VPWR VPWR genblk1\[19\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_246_ _097_ VGND VGND VPWR VPWR _122_ sky130_fd_sc_hd__clkbuf_4
+XFILLER_0_3_93 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+Xclkbuf_3_4__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_4__leaf_clk sky130_fd_sc_hd__clkbuf_16
+XFILLER_0_8_16 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_229_ net67 genblk1\[3\].csa.y VGND VGND VPWR VPWR _112_ sky130_fd_sc_hd__and2_1
+Xhold4 genblk1\[24\].csa.y VGND VGND VPWR VPWR net39 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_24_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_494_ clknet_3_5__leaf_clk genblk1\[24\].csa.hsum2 _084_ VGND VGND VPWR VPWR genblk1\[23\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_477_ clknet_3_6__leaf_clk _007_ _067_ VGND VGND VPWR VPWR genblk1\[16\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XTAP_58 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_69 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_26_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_9_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_53 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_331_ _174_ _172_ VGND VGND VPWR VPWR genblk1\[22\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+X_262_ _122_ net33 VGND VGND VPWR VPWR _132_ sky130_fd_sc_hd__nand2_1
+XPHY_42 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_31 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_82 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_400_ _202_ VGND VGND VPWR VPWR _057_ sky130_fd_sc_hd__inv_2
+XPHY_20 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_2_29 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_10_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_12_85 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xinput16 x[22] VGND VGND VPWR VPWR net16 sky130_fd_sc_hd__clkbuf_1
+Xinput27 x[3] VGND VGND VPWR VPWR net27 sky130_fd_sc_hd__buf_1
+X_245_ _099_ net30 _120_ net96 VGND VGND VPWR VPWR _027_ sky130_fd_sc_hd__a31o_1
+X_314_ _154_ net12 VGND VGND VPWR VPWR _164_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_2_141 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_228_ genblk1\[3\].csa.sc genblk1\[3\].csa.y VGND VGND VPWR VPWR _111_ sky130_fd_sc_hd__xor2_1
+Xhold5 _179_ VGND VGND VPWR VPWR net40 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_17_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_9_82 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_493_ clknet_3_5__leaf_clk _016_ _083_ VGND VGND VPWR VPWR genblk1\[24\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_476_ clknet_3_3__leaf_clk genblk1\[15\].csa.hsum2 _066_ VGND VGND VPWR VPWR genblk1\[14\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XTAP_59 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XPHY_54 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_330_ _154_ net16 VGND VGND VPWR VPWR _174_ sky130_fd_sc_hd__nand2_1
+XPHY_43 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_261_ _099_ net33 _130_ net76 VGND VGND VPWR VPWR _030_ sky130_fd_sc_hd__a31o_1
+XPHY_32 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_10 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_21 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_459_ clknet_3_2__leaf_clk _028_ _049_ VGND VGND VPWR VPWR genblk1\[7\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_6_139 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xinput17 x[23] VGND VGND VPWR VPWR net17 sky130_fd_sc_hd__buf_1
+Xinput28 x[4] VGND VGND VPWR VPWR net28 sky130_fd_sc_hd__buf_1
+X_313_ _133_ net12 _162_ net64 VGND VGND VPWR VPWR _010_ sky130_fd_sc_hd__a31o_1
+X_244_ net95 genblk1\[6\].csa.y VGND VGND VPWR VPWR _121_ sky130_fd_sc_hd__and2_1
+XFILLER_0_2_153 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_227_ _110_ _108_ VGND VGND VPWR VPWR genblk1\[2\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+Xhold6 genblk1\[29\].csa.y VGND VGND VPWR VPWR net41 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_0_85 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_41 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_492_ clknet_3_7__leaf_clk genblk1\[23\].csa.hsum2 _082_ VGND VGND VPWR VPWR genblk1\[22\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_26_85 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_475_ clknet_3_3__leaf_clk _006_ _065_ VGND VGND VPWR VPWR genblk1\[15\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XPHY_55 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_44 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_33 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_260_ net75 genblk1\[10\].csa.sum VGND VGND VPWR VPWR _131_ sky130_fd_sc_hd__and2_1
+XFILLER_0_13_165 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_13_110 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XPHY_11 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_22 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_389_ _201_ VGND VGND VPWR VPWR _047_ sky130_fd_sc_hd__inv_2
+X_458_ clknet_3_2__leaf_clk genblk1\[6\].csa.hsum2 _048_ VGND VGND VPWR VPWR genblk1\[5\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+Xinput18 x[24] VGND VGND VPWR VPWR net18 sky130_fd_sc_hd__buf_1
+Xinput29 x[5] VGND VGND VPWR VPWR net29 sky130_fd_sc_hd__buf_1
+X_243_ genblk1\[6\].csa.sc genblk1\[6\].csa.y VGND VGND VPWR VPWR _120_ sky130_fd_sc_hd__xor2_1
+X_312_ genblk1\[19\].csa.sc net63 VGND VGND VPWR VPWR _163_ sky130_fd_sc_hd__and2_1
+XFILLER_0_23_31 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_2_165 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_2_121 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_18_53 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_226_ _098_ net24 VGND VGND VPWR VPWR _110_ sky130_fd_sc_hd__nand2_1
+Xhold7 _194_ VGND VGND VPWR VPWR net42 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_0_97 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_53 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_209_ csa0.sc net43 VGND VGND VPWR VPWR _100_ sky130_fd_sc_hd__xor2_1
+X_491_ clknet_3_7__leaf_clk _015_ _081_ VGND VGND VPWR VPWR genblk1\[23\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_16_152 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_22_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_22_144 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_474_ clknet_3_3__leaf_clk genblk1\[14\].csa.hsum2 _064_ VGND VGND VPWR VPWR genblk1\[13\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_13_133 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_12 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_85 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_45 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_34 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_457_ clknet_3_2__leaf_clk _027_ _047_ VGND VGND VPWR VPWR genblk1\[6\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_388_ _201_ VGND VGND VPWR VPWR _046_ sky130_fd_sc_hd__inv_2
+XFILLER_0_10_136 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xinput19 x[25] VGND VGND VPWR VPWR net19 sky130_fd_sc_hd__buf_1
+X_311_ genblk1\[19\].csa.sc genblk1\[19\].csa.y VGND VGND VPWR VPWR _162_ sky130_fd_sc_hd__xor2_1
+X_242_ _119_ _117_ VGND VGND VPWR VPWR genblk1\[5\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_2_133 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_3_53 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_18_21 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_225_ _099_ net24 _108_ net92 VGND VGND VPWR VPWR _022_ sky130_fd_sc_hd__a31o_1
+Xhold8 csa0.y VGND VGND VPWR VPWR net43 sky130_fd_sc_hd__dlygate4sd3_1
+X_208_ _098_ VGND VGND VPWR VPWR _099_ sky130_fd_sc_hd__clkbuf_4
+X_490_ clknet_3_7__leaf_clk genblk1\[22\].csa.hsum2 _080_ VGND VGND VPWR VPWR genblk1\[21\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_15_33 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_473_ clknet_3_3__leaf_clk _005_ _063_ VGND VGND VPWR VPWR genblk1\[14\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_6_75 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XPHY_46 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_35 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_4_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XPHY_13 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_24 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_387_ _201_ VGND VGND VPWR VPWR _045_ sky130_fd_sc_hd__inv_2
+X_456_ clknet_3_2__leaf_clk genblk1\[5\].csa.hsum2 _046_ VGND VGND VPWR VPWR genblk1\[4\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_310_ _161_ _159_ VGND VGND VPWR VPWR genblk1\[18\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_23_99 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_23_55 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_241_ _098_ net29 VGND VGND VPWR VPWR _119_ sky130_fd_sc_hd__nand2_1
+X_439_ _199_ VGND VGND VPWR VPWR _093_ sky130_fd_sc_hd__inv_2
+X_224_ net91 genblk1\[2\].csa.y VGND VGND VPWR VPWR _109_ sky130_fd_sc_hd__and2_1
+Xhold9 _101_ VGND VGND VPWR VPWR net44 sky130_fd_sc_hd__dlygate4sd3_1
+X_207_ _097_ VGND VGND VPWR VPWR _098_ sky130_fd_sc_hd__clkbuf_4
+XFILLER_0_9_97 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_16_132 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_16_110 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_472_ clknet_3_4__leaf_clk genblk1\[13\].csa.hsum2 _062_ VGND VGND VPWR VPWR genblk1\[12\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XPHY_47 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_36 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_14 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_25 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_455_ clknet_3_2__leaf_clk _026_ _045_ VGND VGND VPWR VPWR genblk1\[5\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_10_105 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_24 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_386_ _201_ VGND VGND VPWR VPWR _044_ sky130_fd_sc_hd__inv_2
+XFILLER_0_23_12 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_240_ _099_ net29 _117_ _118_ VGND VGND VPWR VPWR _026_ sky130_fd_sc_hd__a31o_1
+X_438_ _205_ VGND VGND VPWR VPWR _092_ sky130_fd_sc_hd__inv_2
+X_369_ _098_ net25 _196_ net46 VGND VGND VPWR VPWR _023_ sky130_fd_sc_hd__a31o_1
+X_223_ genblk1\[2\].csa.sc genblk1\[2\].csa.y VGND VGND VPWR VPWR _108_ sky130_fd_sc_hd__xor2_1
+X_206_ net34 VGND VGND VPWR VPWR _097_ sky130_fd_sc_hd__clkbuf_4
+Xclkbuf_3_5__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_5__leaf_clk sky130_fd_sc_hd__clkbuf_16
+XFILLER_0_16_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_16_144 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_471_ clknet_3_3__leaf_clk _004_ _061_ VGND VGND VPWR VPWR genblk1\[13\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XPHY_48 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_37 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_33 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XPHY_15 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_8_141 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_8_163 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XPHY_26 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_10_117 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_454_ clknet_3_0__leaf_clk genblk1\[4\].csa.hsum2 _044_ VGND VGND VPWR VPWR genblk1\[3\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_385_ _201_ VGND VGND VPWR VPWR _043_ sky130_fd_sc_hd__inv_2
+X_299_ _154_ net9 VGND VGND VPWR VPWR _155_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_23_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_368_ genblk1\[30\].csa.sc net45 VGND VGND VPWR VPWR _197_ sky130_fd_sc_hd__and2_1
+X_437_ _205_ VGND VGND VPWR VPWR _091_ sky130_fd_sc_hd__inv_2
+X_506_ clknet_3_4__leaf_clk genblk1\[30\].csa.hsum2 _096_ VGND VGND VPWR VPWR genblk1\[29\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_222_ _107_ _105_ VGND VGND VPWR VPWR genblk1\[1\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_0_57 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_25_123 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_26_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_9_109 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_470_ clknet_3_4__leaf_clk genblk1\[12\].csa.hsum2 _060_ VGND VGND VPWR VPWR genblk1\[11\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XPHY_49 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_38 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_16 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_384_ _199_ VGND VGND VPWR VPWR _201_ sky130_fd_sc_hd__buf_4
+X_453_ clknet_3_2__leaf_clk _025_ _043_ VGND VGND VPWR VPWR genblk1\[4\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_10_129 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_2_3 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_23_47 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_298_ _097_ VGND VGND VPWR VPWR _154_ sky130_fd_sc_hd__clkbuf_4
+X_367_ genblk1\[30\].csa.sc net45 VGND VGND VPWR VPWR _196_ sky130_fd_sc_hd__xor2_1
+X_505_ clknet_3_4__leaf_clk _023_ _095_ VGND VGND VPWR VPWR genblk1\[30\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_436_ _205_ VGND VGND VPWR VPWR _090_ sky130_fd_sc_hd__inv_2
+XFILLER_0_3_57 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_18_69 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_221_ _098_ net13 VGND VGND VPWR VPWR _107_ sky130_fd_sc_hd__nand2_1
+X_419_ _204_ VGND VGND VPWR VPWR _074_ sky130_fd_sc_hd__inv_2
+XFILLER_0_20_37 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_0_69 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_19_110 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_25_157 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_16_124 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_22_105 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XPHY_17 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_28 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_39 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_383_ _200_ VGND VGND VPWR VPWR _042_ sky130_fd_sc_hd__inv_2
+X_452_ clknet_3_0__leaf_clk genblk1\[3\].csa.hsum2 _042_ VGND VGND VPWR VPWR genblk1\[2\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_12_49 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_130 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XFILLER_0_5_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_297_ _133_ net9 _152_ net60 VGND VGND VPWR VPWR _007_ sky130_fd_sc_hd__a31o_1
+X_504_ clknet_3_4__leaf_clk genblk1\[29\].csa.hsum2 _094_ VGND VGND VPWR VPWR genblk1\[28\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_435_ _205_ VGND VGND VPWR VPWR _089_ sky130_fd_sc_hd__inv_2
+X_366_ _195_ _193_ VGND VGND VPWR VPWR genblk1\[29\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_3_69 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_3_14 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_18_15 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_220_ _099_ net13 _105_ net50 VGND VGND VPWR VPWR _011_ sky130_fd_sc_hd__a31o_1
+X_418_ _204_ VGND VGND VPWR VPWR _073_ sky130_fd_sc_hd__inv_2
+X_349_ _165_ net20 _184_ net66 VGND VGND VPWR VPWR _018_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_24_80 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_0_15 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_22_139 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_26_26 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+Xhold60 genblk1\[6\].csa.sc VGND VGND VPWR VPWR net95 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_21_150 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XPHY_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_18 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_382_ _200_ VGND VGND VPWR VPWR _041_ sky130_fd_sc_hd__inv_2
+X_451_ clknet_3_0__leaf_clk _024_ _041_ VGND VGND VPWR VPWR genblk1\[3\].csa.sc sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_27_80 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XTAP_120 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_296_ net59 genblk1\[16\].csa.y VGND VGND VPWR VPWR _153_ sky130_fd_sc_hd__and2_1
+X_365_ _097_ net23 VGND VGND VPWR VPWR _195_ sky130_fd_sc_hd__nand2_1
+X_503_ clknet_3_5__leaf_clk _021_ _093_ VGND VGND VPWR VPWR genblk1\[29\].csa.sc sky130_fd_sc_hd__dfrtp_1
+X_434_ _205_ VGND VGND VPWR VPWR _088_ sky130_fd_sc_hd__inv_2
+XFILLER_0_3_26 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_2_139 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XFILLER_0_13_71 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_417_ _199_ VGND VGND VPWR VPWR _204_ sky130_fd_sc_hd__buf_4
+X_348_ net65 genblk1\[26\].csa.y VGND VGND VPWR VPWR _185_ sky130_fd_sc_hd__and2_1
+X_279_ _142_ _140_ VGND VGND VPWR VPWR genblk1\[12\].csa.hsum2 sky130_fd_sc_hd__xnor2_1
+XFILLER_0_24_70 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+Xclkbuf_3_0__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_3_0__leaf_clk sky130_fd_sc_hd__clkbuf_16
+XFILLER_0_1_81 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xhold61 _121_ VGND VGND VPWR VPWR net96 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold50 genblk1\[13\].csa.sc VGND VGND VPWR VPWR net85 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_16_71 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+XPHY_19 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_381_ _200_ VGND VGND VPWR VPWR _040_ sky130_fd_sc_hd__inv_2
+X_450_ clknet_3_1__leaf_clk genblk1\[2\].csa.hsum2 _040_ VGND VGND VPWR VPWR genblk1\[1\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+XTAP_121 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_110 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+X_502_ clknet_3_5__leaf_clk genblk1\[28\].csa.hsum2 _092_ VGND VGND VPWR VPWR genblk1\[27\].csa.y
++ sky130_fd_sc_hd__dfrtp_1
+X_433_ _205_ VGND VGND VPWR VPWR _087_ sky130_fd_sc_hd__inv_2
+XFILLER_0_11_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_295_ genblk1\[16\].csa.sc genblk1\[16\].csa.y VGND VGND VPWR VPWR _152_ sky130_fd_sc_hd__xor2_1
+XFILLER_0_23_39 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+XFILLER_0_3_38 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_364_ _165_ net23 _193_ net42 VGND VGND VPWR VPWR _021_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_13_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_2
+X_416_ _203_ VGND VGND VPWR VPWR _072_ sky130_fd_sc_hd__inv_2
+XFILLER_0_0_3 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+X_347_ genblk1\[26\].csa.sc genblk1\[26\].csa.y VGND VGND VPWR VPWR _184_ sky130_fd_sc_hd__xor2_1
+X_278_ _122_ net5 VGND VGND VPWR VPWR _142_ sky130_fd_sc_hd__nand2_1
+XFILLER_0_1_93 VPWR VGND VPWR VGND sky130_ef_sc_hd__decap_12
+Xhold40 genblk1\[9\].csa.sc VGND VGND VPWR VPWR net75 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold62 genblk1\[4\].csa.sc VGND VGND VPWR VPWR net97 sky130_fd_sc_hd__dlygate4sd3_1
+Xhold51 _144_ VGND VGND VPWR VPWR net86 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_16_83 VGND VGND VPWR VPWR sky130_fd_sc_hd__fill_1
+X_380_ _200_ VGND VGND VPWR VPWR _039_ sky130_fd_sc_hd__inv_2
+XTAP_122 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_111 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+XTAP_100 VGND VPWR sky130_fd_sc_hd__tapvpwrvgnd_1
+.ends
+
