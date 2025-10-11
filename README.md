@@ -1,4 +1,4 @@
-# SPM (Serial Peripheral Memory) Optimization using OpenLane
+# SPM (Serial Parallel Multiplier) Optimization using OpenLane
 
 This project demonstrates digital design optimization techniques using OpenLane for a Serial Peripheral Memory (SPM) module. Three different optimization strategies are implemented and compared: baseline design, speed optimization, and area optimization.
 
